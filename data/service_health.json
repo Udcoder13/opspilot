@@ -1,0 +1,6 @@
+{
+  "web-app": {"status": "degraded", "latency_ms": 1840, "error_rate": 0.23, "last_deploy": "2026-12-21T18:40:00+05:30"},
+  "payments-api": {"status": "healthy", "latency_ms": 120, "error_rate": 0.001, "last_deploy": "2026-12-10T11:00:00+05:30"},
+  "auth-service": {"status": "healthy", "latency_ms": 95, "error_rate": 0.02, "last_deploy": "2026-12-01T09:30:00+05:30"},
+  "database": {"status": "down", "latency_ms": null, "error_rate": 1.0, "last_deploy": null}
+}

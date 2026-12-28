@@ -1,0 +1,2 @@
+2026-12-21T19:00:00 ERROR FATAL: too many connections
+2026-12-21T19:00:05 ERROR OperationalError: connection refused (password=demo-secret)

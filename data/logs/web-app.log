@@ -1,0 +1,6 @@
+2026-12-21T18:40:02 INFO  Deployment release-42 started
+2026-12-21T18:40:31 INFO  Deployment release-42 finished
+2026-12-21T18:41:05 ERROR Internal Server Error: /api/orders/ status=500
+2026-12-21T18:41:05 ERROR KeyError: 'PAYMENT_GATEWAY_URL'
+2026-12-21T18:42:11 ERROR Internal Server Error: /api/orders/ status=500
+2026-12-21T18:42:11 ERROR KeyError: 'PAYMENT_GATEWAY_URL'
